@@ -12,3 +12,16 @@
   font-weight: 400;
   font-style: normal;
 }
+
+/* Hide scrollbar for Chrome, Safari, Edge */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox & IE/Edge */
+html,
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

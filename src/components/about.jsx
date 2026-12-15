@@ -2,11 +2,11 @@ import Team  from "../assets/team.webp";
 
 export default function About() {
     return (
-        <section className="about-section flex justify-center items-center gap-6 bg-[#9DA2D6] h-full md:h-[60vh] p-4">
+        <section className="about-section flex justify-center items-center gap-6 bg-[#9DA2D6] min-h-[60vh] py-16">
             <div className="about-container flex flex-col md:flex-row justify-center items-center gap-6 p-4">
-                <div className="about-image w-100 ">
+                <div className="about-image w-full max-w-md ">
                     <img src={Team} alt="Team"
-                        className="w-full h-64 object-cover" />
+                        className="w-full h-64 md:h-80 rounded-lg object-cover" />
                 </div>
                 <div className="about-text w-[40%] flex flex-col justify-center  gap-4 p-5">
                     <h2 className="text-3xl font-bold">About Us</h2>

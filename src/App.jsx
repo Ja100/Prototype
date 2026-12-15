@@ -4,7 +4,7 @@ function App() {
 
 
   return (
-    <section className="App overflow-hidden">
+    <section className="App overflow-x-hidden">
       <Routes>
         <Route path="/" element={<Home />} />
       </Routes>

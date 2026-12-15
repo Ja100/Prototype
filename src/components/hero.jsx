@@ -15,17 +15,17 @@ export default function Hero() {
     }, []);
 
     return (
-        <section className="hero-section relative w-full md:h-110  flex items-center bg-[#FAF6EE] md:flex-row gap-4 px-4 py-8 ">
+        <section className="hero-section relative w-full md:h-110  flex items-center bg-[#FAF6EE] md:flex-row gap-4 px-4 py-8 overflow-hidden">
             <article className="hero-banner">
                 <div className="banner-slides absolute inset-y-0 right-0 w-full md:w-[62%] h-64 md:h-full">
                     {BannerSlides.map((slide) => (
                         <img key={slide.id} src={slide.image} alt={slide.title}
-                            className={`absolute h-full inset-0 object-cover transition-opacity duration-1000 ease-in-out 
+                            className={`absolute w-full h-full inset-0 object-cover transition-opacity duration-1000 ease-in-out 
                                 ${currentSlide === BannerSlides.indexOf(slide) ? 'opacity-100' : 'opacity-0'}`} />
                     ))}
                     <div className="absolute inset-0 bg-linear-to-r from-[#FAF6EE] via-[#FAF6EE]/10 to-transparent" />
         {/* Mobile bottom fade so text stays readable on small screens */}
-                    <div className="absolute inset-0 bg-linear-to-t from-[#FAF6EE] via-transparent to-transparent md:hidden" />
+                    <div className="absolute inset-0 bg-linear-to-t from-[#FAF6EE] via-transparent to-transparent" />
                 </div>
             </article>
 

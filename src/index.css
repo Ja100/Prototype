@@ -1,1 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Kablammo&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-henny: "Henny Penny", system-ui;
+  --font-kablammo: "Kablammo", system-ui;
+}
+
+/* Optional: Keep your custom utility class if you prefer using it directly */
+.henny-penny-regular {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}

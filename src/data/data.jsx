@@ -2,8 +2,8 @@ import Messiah from '../assets/performer-1.jpg';
 import Tony from '../assets/performer-2.jpg';
 import Beni from '../assets/performer-3.jpg';
 import Hugues from '../assets/performer-4.png';
-import Banner1 from '../assets/banner-1.jpg';
-import Banner2 from '../assets/banner-2.jpg';
+import Banner1 from '../assets/banner1.jpeg';
+import Banner2 from '../assets/banner2.jpeg';
 
 export const Performers = [
     {

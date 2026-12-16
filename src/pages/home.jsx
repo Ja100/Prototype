@@ -4,7 +4,7 @@ import About from "../components/about";
 import Illusionists from "../components/illusionists";
 export default function Home() {
     return (
-        <main className="min-h-screen overflow-x-clip">
+        <main className="flex flex-col items-center justify-center w-full h-full bg-mist-300">
             <Navbar />
             <Hero />
             <About />

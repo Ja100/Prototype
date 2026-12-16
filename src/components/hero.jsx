@@ -2,6 +2,7 @@ import {useState, useEffect} from "react";
 
 import { BannerSlides } from "../data/data";
 
+
 export default function Hero() {
     const [currentSlide, setCurrentSlide] = useState(0);
 
@@ -15,7 +16,7 @@ export default function Hero() {
     }, []);
 
     return (
-        <section className="hero-section relative w-full md:h-110  flex items-center bg-[#FAF6EE] md:flex-row gap-4 px-4 py-8 overflow-hidden">
+        <section className="hero-section relative w-full md:h-110  items-center bg-[#FAF6EE] md:flex-row gap-4 px-4 py-8 ">
             <article className="hero-banner">
                 <div className="banner-slides absolute inset-y-0 right-0 w-full md:w-[62%] h-64 md:h-full">
                     {BannerSlides.map((slide) => (
@@ -29,7 +30,7 @@ export default function Hero() {
                 </div>
             </article>
 
-            <article className="hero-text flex flex-col justify-center items-start md:w-[48%] h-full px-4 md:px-8">
+            <article className="hero-text flex flex-col justify-center items-center md:w-[65%] h-full px-4 md:px-8">
                 <div className="relative z-10 max-w-xl space-y-5">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">MAGIC GUARDS: 
                         <span className="block text-[#F9A826] text-3xl md:text-4xl"> Revealing The Extraordinary!</span>

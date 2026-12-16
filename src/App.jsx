@@ -4,7 +4,7 @@ function App() {
 
 
   return (
-    <section className="App ">
+    <section className="App flex justify-center">
       <Routes>
         <Route path="/" element={<Home />} />
       </Routes>

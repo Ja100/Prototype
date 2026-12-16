@@ -12,6 +12,7 @@ export const Performers = [
         image: Messiah,
         description: 'A talented illusionist known for his soulful performances.',
         specialty: 'Close-up magic and Restoration illusions',
+        instagram: 'www.instagram.com/messiah_philipo/'
     },
     {
         id: 2,
@@ -19,6 +20,7 @@ export const Performers = [
         image: Tony,
         description: 'A gifted illusioni with a passion for dramatic roles.',
         specialty: 'Escapology and Mentalism',
+        inatagram: 'www.instagram.com/tonyhayimana/'
     },
     {
         id: 3,
@@ -26,6 +28,7 @@ export const Performers = [
         image: Beni,
         description: 'A skilled magician who captivates audiences with his tricks.',
         specialty: 'Card tricks and sleight of hand',
+        instagram: 'www.instagram.com/beniiradukunda/'
     },
     {
         id: 4,
@@ -33,6 +36,7 @@ export const Performers = [
         image: Hugues,
         description: 'A versatile performer with a flair for the dramatic.',
         specialty: 'Restoration and transformation illusions',
+        instagram: 'www.instagram.com/hugues_kwizera/'
     }
 ];
 

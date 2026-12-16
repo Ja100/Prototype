@@ -18,7 +18,7 @@ export default function Illusionists() {
                         <p className="text-center text-md text-gray-600">{performer.specialty}</p>
                         <p className="flex gap-x-4 ">
                             <a
-                                href={`https://${performer.instagram}`}
+                                href={`${performer.instagram}`}
                                 target="_blank" rel='noopener noreferrer'
                                 aria-label="Instagram"
                             >

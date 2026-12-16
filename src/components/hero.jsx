@@ -3,7 +3,7 @@ import {useState, useEffect} from "react";
 import { BannerSlides } from "../data/data";
 
 
-export default function Hero() {
+export default function Hero( { className=""}) {
     const [currentSlide, setCurrentSlide] = useState(0);
 
     useEffect(() => {
@@ -16,7 +16,7 @@ export default function Hero() {
     }, []);
 
     return (
-        <section className="hero-section relative w-full md:h-110  items-center bg-[#FAF6EE] md:flex-row gap-4 px-4 py-8 ">
+        <section className={`hero-section relative w-full min-h-110px md:h-130 flex items-center bg-[#FAF6EE] px-4 pt-24 pb-8 md:pt-28 ${className}`}>
             <article className="hero-banner">
                 <div className="banner-slides absolute inset-y-0 right-0 w-full md:w-[62%] h-64 md:h-full">
                     {BannerSlides.map((slide) => (

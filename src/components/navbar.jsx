@@ -5,7 +5,7 @@ export default function Navbar() {
     return (
         <nav className="sticky top-4 z-50 hidden h-15 w-[65%] md:flex justify-between items-center border-2 border-slate-300 px-4 bg-gray-300 rounded-full shadow-xl">
             <section className="BrandName">
-                    <span className="text-xl px-3 font-bold text-slate-700">Magic Guards</span>
+                    <span className="text-xl px-3 font-bold text-slate-800">Magic Guards</span>
             
             </section>
             <section className="navbar-links">

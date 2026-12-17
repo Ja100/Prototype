@@ -16,9 +16,9 @@ export default function Hero( { className=""}) {
     }, []);
 
     return (
-        <section className={`hero-section relative w-full min-h-110px md:h-130 flex items-center bg-[#FAF6EE] px-4 pt-24 pb-8 md:pt-28 ${className}`}>
-            <article className="hero-banner">
-                <div className="banner-slides absolute inset-y-0 right-0 w-full md:w-[62%] h-64 md:h-full">
+        <section className={`hero-section relative w-full min-h-110px md:h-130 flex flex-col md:flex-row items-center bg-[#FAF6EE] px-4 pt-24 pb-8 md:pt-28 ${className}`}>
+            <article className="hero-banner w-full md:w-auto">
+                <div className="banner-slides absolute inset-x-0 top-0 md:inset-x-auto md:inset-y-0 md:right-0 w-full md:w-[62%] h-64 sm:h-72 md:h-full">
                     {BannerSlides.map((slide) => (
                         <img key={slide.id} src={slide.image} alt={slide.title}
                             className={`absolute w-full h-full inset-0 object-cover transition-opacity duration-1000 ease-in-out 
@@ -30,12 +30,12 @@ export default function Hero( { className=""}) {
                 </div>
             </article>
 
-            <article className="hero-text flex flex-col justify-center items-center md:w-[65%] h-full px-4 md:px-8">
-                <div className="relative z-10 max-w-xl space-y-5">
-                    <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">MAGIC GUARDS: 
-                        <span className="block text-[#F9A826] text-3xl md:text-4xl"> Revealing The Extraordinary!</span>
+            <article className="hero-text flex flex-col justify-center items-center w-full md:w-[65%] h-full px-2 sm:px-4 md:px-8 pt-40 sm:pt-48 md:pt-0 text-center md:text-left">
+                <div className="relative z-10 max-w-xl space-y-3 sm:space-y-5">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-2 sm:mb-4 leading-tight">MAGIC GUARDS: 
+                        <span className="block text-[#F9A826] text-2xl sm:text-3xl md:text-4xl"> Revealing The Extraordinary!</span>
                     </h1>
-                    <p className="text-lg md:text-xl mb-6">
+                    <p className="text-base sm:text-lg md:text-xl mb-4 sm:mb-6">
                         {BannerSlides[currentSlide]?.text}
                     </p>
                 </div>
